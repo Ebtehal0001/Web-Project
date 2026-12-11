@@ -12,3 +12,5 @@
 - `public/js/` -> Member 2 (Frontend JS - ES6 Classes)
 - `server.js`, `routes/`, `middleware/`, `controllers/` -> Member 3 (Backend)
 - `config/`, `models/`, `controllers/` -> Member 4 (Database & Integration)
+
+
