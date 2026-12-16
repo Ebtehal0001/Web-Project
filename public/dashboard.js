@@ -296,6 +296,7 @@ class DashboardController {
       addBtn.addEventListener('click', () => {
         window.location.href = 'tasks.html?add=1';
       });
+          this.api.on('taskly:task-created', () => this.loadDashboard());
     }
 
     document.querySelector('.tasks-card')?.addEventListener('click', async (event) => {
