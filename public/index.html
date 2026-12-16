@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskly | Organize Your Student Life</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body class="landing-page" id="landing-page">
+
+    <!-- Navigation -->
+    <header class="landing-navbar" id="landing-navbar">
+
+        <a href="index.html" class="landing-logo" id="landing-logo">
+            <span class="landing-logo-icon" id="landing-logo-icon">T</span>
+            taskly<span class="logo-dot">.</span>
+        </a>
+
+        <nav class="landing-nav" id="landing-nav">
+            <a href="#home" class="landing-nav-link active" id="nav-home">Home</a>
+            <a href="#features" class="landing-nav-link" id="nav-features">Features</a>
+            <a href="#how-it-works" class="landing-nav-link" id="nav-how-it-works">How It Works</a>
+        </nav>
+
+        <div class="landing-nav-actions" id="landing-nav-actions">
+            <a href="login.html" class="nav-login" id="nav-login">Log In</a>
+            <a href="register.html" class="nav-signup" id="nav-signup">
+                Get Started <span id="nav-signup-arrow">→</span>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <main id="main-content">
+
+        <section class="landing-hero" id="home">
+
+            <div class="hero-content" id="hero-content">
+
+                <div class="hero-badge" id="hero-badge">
+                    <span class="badge-dot" id="hero-badge-dot"></span>
+                    YOUR STUDENT PRODUCTIVITY PARTNER
+                </div>
+
+                <h1 id="hero-title">
+                    Make Your<br>
+                    <span id="hero-title-highlight">Student Life</span><br>
+                    More Organized.
+                </h1>
+
+                <p class="hero-description" id="hero-description">
+                    Stay on top of your assignments, exams, and deadlines.
+                    Taskly helps you organize your university life
+                    and focus on what matters most.
+                </p>
+
+                <div class="hero-buttons" id="hero-buttons">
+
+                    <a href="register.html" class="hero-primary-button" id="hero-primary-button">
+                        Get Started for Free
+                        <span id="hero-primary-arrow">→</span>
+                    </a>
+
+                    <a href="#features" class="hero-secondary-button" id="hero-secondary-button">
+                        Explore Features
+                    </a>
+
+                </div>
+
+                <div class="hero-trust" id="hero-trust">
+
+                    <div class="trust-icon" id="trust-icon">✓</div>
+
+                    <p id="trust-description">
+                        Everything you need to stay organized,
+                        all in one place.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Visual -->
+            <div class="hero-visual" id="hero-visual">
+
+                <div class="visual-decoration visual-circle-one" id="visual-circle-one"></div>
+                <div class="visual-decoration visual-circle-two" id="visual-circle-two"></div>
+
+                <div class="floating-label label-top" id="floating-label-top">
+                    <span class="floating-label-icon" id="floating-label-icon">✓</span>
+                    Task completed!
+                </div>
+
+
+                <!-- Dashboard Preview -->
+                <div class="preview-window" id="preview-window">
+
+                    <div class="preview-header" id="preview-header">
+
+                        <div class="preview-brand" id="preview-brand">
+                            <span class="preview-logo" id="preview-logo">T</span>
+                            taskly<span id="preview-brand-dot">.</span>
+                        </div>
+
+                        <div class="preview-profile" id="preview-profile">S</div>
+
+                    </div>
+
+
+                    <div class="preview-body" id="preview-body">
+
+                        <div class="preview-sidebar" id="preview-sidebar">
+                            <span class="preview-side-active" id="preview-sidebar-dashboard">▦</span>
+                            <span id="preview-sidebar-tasks">☷</span>
+                            <span id="preview-sidebar-calendar">▣</span>
+                            <span id="preview-sidebar-settings">⚙</span>
+                        </div>
+
+
+                        <div class="preview-main" id="preview-main">
+
+                            <p class="preview-greeting" id="preview-greeting">YOUR DASHBOARD</p>
+
+                            <h3 id="preview-title">Welcome back! 👋</h3>
+
+                            <p class="preview-subtitle" id="preview-subtitle">
+                                Here's your productivity overview.
+                            </p>
+
+
+                            <div class="preview-stats" id="preview-stats">
+
+                                <div class="preview-stat" id="preview-stat-tasks">
+                                    <span id="preview-stat-tasks-label">Tasks</span>
+                                    <strong id="preview-stat-tasks-value">12</strong>
+                                    <div class="mini-bar purple-bar" id="preview-stat-tasks-bar"></div>
+                                </div>
+
+                                <div class="preview-stat" id="preview-stat-completed">
+                                    <span id="preview-stat-completed-label">Completed</span>
+                                    <strong id="preview-stat-completed-value">08</strong>
+                                    <div class="mini-bar green-bar" id="preview-stat-completed-bar"></div>
+                                </div>
+
+                                <div class="preview-stat" id="preview-stat-pending">
+                                    <span id="preview-stat-pending-label">Pending</span>
+                                    <strong id="preview-stat-pending-value">04</strong>
+                                    <div class="mini-bar orange-bar" id="preview-stat-pending-bar"></div>
+                                </div>
+
+                            </div>
+
+
+                            <div class="preview-task-section" id="preview-task-section">
+
+                                <div class="preview-section-heading" id="preview-section-heading">
+                                    <strong id="preview-section-title">Today's Tasks</strong>
+                                    <span id="preview-view-all">View all →</span>
+                                </div>
+
+
+                                <div class="preview-task" id="preview-task-1">
+                                    <span class="preview-checkbox checked" id="preview-task-1-checkbox">✓</span>
+                                    <div id="preview-task-1-info">
+                                        <strong id="preview-task-1-title">Study Mathematics</strong>
+                                        <small id="preview-task-1-description">Completed</small>
+                                    </div>
+                                    <span class="preview-status done" id="preview-task-1-status">Done</span>
+                                </div>
+
+
+                                <div class="preview-task" id="preview-task-2">
+                                    <span class="preview-checkbox" id="preview-task-2-checkbox"></span>
+                                    <div id="preview-task-2-info">
+                                        <strong id="preview-task-2-title">Web Development Project</strong>
+                                        <small id="preview-task-2-description">Due tomorrow</small>
+                                    </div>
+                                    <span class="preview-status urgent" id="preview-task-2-status">High</span>
+                                </div>
+
+
+                                <div class="preview-task" id="preview-task-3">
+                                    <span class="preview-checkbox" id="preview-task-3-checkbox"></span>
+                                    <div id="preview-task-3-info">
+                                        <strong id="preview-task-3-title">Prepare Exam Notes</strong>
+                                        <small id="preview-task-3-description">Due Friday</small>
+                                    </div>
+                                    <span class="preview-status upcoming" id="preview-task-3-status">Soon</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="floating-label label-bottom" id="floating-label-bottom">
+                    <span class="floating-progress" id="floating-progress">75%</span>
+                    <div id="floating-progress-info">
+                        <strong id="floating-progress-title">Stay productive</strong>
+                        <small id="floating-progress-description">You're doing great!</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features-section" id="features">
+
+            <div class="section-heading" id="features-heading">
+
+                <span class="section-eyebrow" id="features-eyebrow">WHY TASKLY?</span>
+
+                <h2 id="features-title">
+                    Everything You Need<br>
+                    <span id="features-title-highlight">To Stay on Track.</span>
+                </h2>
+
+                <p id="features-description">
+                    Manage your academic responsibilities with simple
+                    and powerful tools designed for university students.
+                </p>
+
+            </div>
+
+
+            <div class="features-grid" id="features-grid">
+
+                <article class="feature-card" id="feature-task-management">
+
+                    <div class="feature-icon feature-purple" id="feature-task-management-icon">☷</div>
+
+                    <h3 id="feature-task-management-title">Task Management</h3>
+
+                    <p id="feature-task-management-description">
+                        Create, edit, and organize your assignments
+                        and daily university tasks in one place.
+                    </p>
+
+                    <span class="feature-number" id="feature-task-management-number">01</span>
+
+                </article>
+
+
+                <article class="feature-card" id="feature-deadline-tracking">
+
+                    <div class="feature-icon feature-orange" id="feature-deadline-tracking-icon">◷</div>
+
+                    <h3 id="feature-deadline-tracking-title">Deadline Tracking</h3>
+
+                    <p id="feature-deadline-tracking-description">
+                        Keep track of submission dates and upcoming
+                        deadlines so you never miss an important task.
+                    </p>
+
+                    <span class="feature-number" id="feature-deadline-tracking-number">02</span>
+
+                </article>
+
+
+                <article class="feature-card" id="feature-progress-tracking">
+
+                    <div class="feature-icon feature-green" id="feature-progress-tracking-icon">✓</div>
+
+                    <h3 id="feature-progress-tracking-title">Progress Tracking</h3>
+
+                    <p id="feature-progress-tracking-description">
+                        Monitor your completed and pending tasks
+                        and see how much you have achieved.
+                    </p>
+
+                    <span class="feature-number" id="feature-progress-tracking-number">03</span>
+
+                </article>
+
+
+                <article class="feature-card" id="feature-smart-priority">
+
+                    <div class="feature-icon feature-pink" id="feature-smart-priority-icon">↗</div>
+
+                    <h3 id="feature-smart-priority-title">Smart Priority</h3>
+
+                    <p id="feature-smart-priority-description">
+                        Automatically organize tasks based on their
+                        deadlines and highlight tasks that need attention.
+                    </p>
+
+                    <span class="feature-number" id="feature-smart-priority-number">04</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- How It Works -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-heading" id="how-heading">
+
+                <span class="section-eyebrow" id="how-eyebrow">GETTING STARTED</span>
+
+                <h2 id="how-title">
+                    Simple Steps.<br>
+                    <span id="how-title-highlight">Better Organization.</span>
+                </h2>
+
+                <p id="how-description">
+                    Getting your university life organized has never been easier.
+                </p>
+
+            </div>
+
+
+            <div class="steps-grid" id="steps-grid">
+
+                <div class="step-card" id="step-create-account">
+
+                    <div class="step-number" id="step-create-account-number">01</div>
+
+                    <h3 id="step-create-account-title">Create Your Account</h3>
+
+                    <p id="step-create-account-description">
+                        Sign up for Taskly and create your personal account.
+                    </p>
+
+                </div>
+
+
+                <div class="step-connector" id="step-connector-1">→</div>
+
+
+                <div class="step-card" id="step-add-tasks">
+
+                    <div class="step-number" id="step-add-tasks-number">02</div>
+
+                    <h3 id="step-add-tasks-title">Add Your Tasks</h3>
+
+                    <p id="step-add-tasks-description">
+                        Add your assignments, exams, and important deadlines.
+                    </p>
+
+                </div>
+
+
+                <div class="step-connector" id="step-connector-2">→</div>
+
+
+                <div class="step-card" id="step-stay-on-track">
+
+                    <div class="step-number" id="step-stay-on-track-number">03</div>
+
+                    <h3 id="step-stay-on-track-title">Stay on Track</h3>
+
+                    <p id="step-stay-on-track-description">
+                        Follow your priorities and monitor your progress.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Final Call to Action -->
+        <section class="landing-cta" id="landing-cta">
+
+            <div class="cta-content" id="cta-content">
+
+                <span class="cta-eyebrow" id="cta-eyebrow">READY TO GET ORGANIZED?</span>
+
+                <h2 id="cta-title">
+                    Your Goals Deserve<br>
+                    A Better Plan.
+                </h2>
+
+                <p id="cta-description">
+                    Start organizing your university life today
+                    and make every task count.
+                </p>
+
+                <a href="register.html" class="cta-button" id="cta-button">
+                    Create Your Free Account
+                    <span id="cta-button-arrow">→</span>
+                </a>
+
+            </div>
+
+            <div class="cta-decoration" id="cta-decoration"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="landing-footer" id="landing-footer">
+
+        <a href="index.html" class="landing-logo" id="footer-logo">
+            <span class="landing-logo-icon" id="footer-logo-icon">T</span>
+            taskly<span class="logo-dot">.</span>
+        </a>
+
+        <p id="footer-description">
+            Made for students, by students.
+        </p>
+
+        <span id="footer-copyright">© 2026 Taskly. All rights reserved.</span>
+
+    </footer>
+
+</body>
+</html>

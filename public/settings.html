@@ -1,0 +1,720 @@
+
+<!DOCTYPE html>
+<html lang="en" id="settings-html">
+
+<head id="settings-head">
+    <meta charset="UTF-8" id="settings-meta-charset">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="settings-meta-viewport">
+
+    <title id="settings-title">Taskly | Settings</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" id="settings-font-preconnect">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin id="settings-font-preconnect-2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" id="settings-font">
+
+    <link rel="stylesheet" href="style.css" id="settings-main-css">
+    <link rel="stylesheet" href="settings.css" id="settings-page-css">
+</head>
+
+<body class="settings-page" id="settings-page">
+
+    <div class="settings-layout" id="settings-layout">
+
+
+        <!-- Sidebar -->
+        <aside class="settings-sidebar" id="settings-sidebar">
+
+
+            <!-- Logo -->
+            <a href="index.html" class="settings-logo" id="settings-logo">
+
+                <span class="settings-logo-icon" id="settings-logo-icon">T</span>
+
+                taskly<span id="settings-logo-dot">.</span>
+
+            </a>
+
+
+            <!-- Main Navigation -->
+            <div class="settings-menu" id="settings-menu">
+
+                <p class="settings-menu-label" id="settings-menu-label">
+                    MENU
+                </p>
+
+
+                <a href="dashboard.html" class="settings-nav-link" id="settings-dashboard-link">
+
+                    <span id="settings-dashboard-icon">▦</span>
+
+                    Dashboard
+
+                </a>
+
+
+                <a href="tasks.html" class="settings-nav-link" id="settings-tasks-link">
+
+                    <span id="settings-tasks-icon">☷</span>
+
+                    My Tasks
+
+                </a>
+
+
+                <a href="calendar.html" class="settings-nav-link" id="settings-calendar-link">
+
+                    <span id="settings-calendar-icon">▣</span>
+
+                    Calendar
+
+                </a>
+
+            </div>
+
+
+            <!-- Sidebar Bottom -->
+            <div class="settings-sidebar-bottom" id="settings-sidebar-bottom">
+
+                <p class="settings-menu-label" id="settings-preferences-label">
+                    PREFERENCES
+                </p>
+
+
+                <a href="settings.html" class="settings-nav-link settings-active" id="settings-current-link">
+
+                    <span id="settings-current-icon">⚙</span>
+
+                    Settings
+
+                </a>
+
+
+                <a href="index.html" class="settings-nav-link" id="settings-sidebar-logout-link">
+
+                    <span id="settings-sidebar-logout-icon">↪</span>
+
+                    Log Out
+
+                </a>
+
+
+                <!-- Sidebar Profile -->
+                <div class="settings-sidebar-profile" id="settings-sidebar-profile">
+
+                    <div class="settings-avatar" id="settings-sidebar-avatar">
+                        S
+                    </div>
+
+                    <div id="settings-sidebar-profile-info">
+
+                        <strong id="settings-sidebar-name">
+                            Student Name
+                        </strong>
+
+                        <p id="settings-sidebar-role">
+                            University Student
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="settings-main" id="settings-main">
+
+
+            <!-- Page Header -->
+            <header class="settings-header" id="settings-header">
+
+                <div id="settings-header-content">
+
+                    <p class="settings-eyebrow" id="settings-eyebrow">
+                        ACCOUNT & PREFERENCES
+                    </p>
+
+                    <h1 id="settings-heading">
+                        Settings
+                    </h1>
+
+                    <p class="settings-header-description" id="settings-header-description">
+                        Manage your account and customize your Taskly experience.
+                    </p>
+
+                </div>
+
+
+                <a href="dashboard.html" class="back-dashboard" id="settings-back-dashboard">
+                    ← Back to Dashboard
+                </a>
+
+            </header>
+
+
+            <!-- Settings Content -->
+            <div class="settings-content" id="settings-content">
+
+
+                <!-- Profile Settings -->
+                <section class="settings-card" id="profile-settings-card">
+
+
+                    <div class="settings-card-heading" id="profile-card-heading">
+
+                        <div class="settings-heading-icon purple-setting-icon" id="profile-heading-icon">
+                            ♙
+                        </div>
+
+                        <div id="profile-heading-content">
+
+                            <h2 id="profile-card-title">
+                                Profile Information
+                            </h2>
+
+                            <p id="profile-card-description">
+                                Update your personal account information.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Profile Display -->
+                    <div class="profile-edit-section" id="profile-edit-section">
+
+                        <div class="large-avatar" id="profile-large-avatar">
+                            S
+                        </div>
+
+                        <div id="profile-display-info">
+
+                            <h3 id="profile-display-name">
+                                Student Name
+                            </h3>
+
+                            <p id="profile-display-role">
+                                University Student
+                            </p>
+
+                            <span class="profile-note" id="profile-note">
+                                Personal account
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Profile Form -->
+                    <div class="settings-form-grid" id="settings-profile-form">
+
+
+                        <div class="settings-field" id="settings-name-field">
+
+                            <label for="full-name" id="settings-name-label">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="full-name"
+                                name="fullName"
+                                value="Student Name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                            >
+
+                        </div>
+
+
+                        <div class="settings-field" id="settings-email-field">
+
+                            <label for="email" id="settings-email-label">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                value="student@example.com"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                            >
+
+                        </div>
+
+
+                        <div class="settings-field" id="settings-university-field">
+
+                            <label for="university" id="settings-university-label">
+                                University
+                            </label>
+
+                            <input
+                                type="text"
+                                id="university"
+                                name="university"
+                                placeholder="Your university"
+                            >
+
+                        </div>
+
+
+                        <div class="settings-field" id="settings-major-field">
+
+                            <label for="major" id="settings-major-label">
+                                Major
+                            </label>
+
+                            <input
+                                type="text"
+                                id="major"
+                                name="major"
+                                placeholder="Your academic major"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-card-footer" id="profile-card-footer">
+
+                        <button type="button" class="save-button" id="save-profile-button">
+                            Save Changes
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Notifications -->
+                <section class="settings-card" id="notifications-settings-card">
+
+
+                    <div class="settings-card-heading" id="notifications-card-heading">
+
+                        <div class="settings-heading-icon green-setting-icon" id="notifications-heading-icon">
+                            🔔
+                        </div>
+
+                        <div id="notifications-heading-content">
+
+                            <h2 id="notifications-card-title">
+                                Notifications
+                            </h2>
+
+                            <p id="notifications-card-description">
+                                Choose which notifications you want to receive.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Task Reminders -->
+                    <div class="setting-option" id="task-reminders-option">
+
+                        <div id="task-reminders-content">
+
+                            <h3 id="task-reminders-title">
+                                Task Reminders
+                            </h3>
+
+                            <p id="task-reminders-description">
+                                Receive reminders about your upcoming tasks.
+                            </p>
+
+                        </div>
+
+                        <label class="toggle-switch" for="task-reminders-checkbox" id="task-reminders-toggle">
+
+                            <input
+                                type="checkbox"
+                                id="task-reminders-checkbox"
+                                name="taskReminders"
+                                checked
+                            >
+
+                            <span class="toggle-slider" id="task-reminders-slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Deadline Alerts -->
+                    <div class="setting-option" id="deadline-alerts-option">
+
+                        <div id="deadline-alerts-content">
+
+                            <h3 id="deadline-alerts-title">
+                                Deadline Alerts
+                            </h3>
+
+                            <p id="deadline-alerts-description">
+                                Get notified when a task deadline is approaching.
+                            </p>
+
+                        </div>
+
+                        <label class="toggle-switch" for="deadline-alerts-checkbox" id="deadline-alerts-toggle">
+
+                            <input
+                                type="checkbox"
+                                id="deadline-alerts-checkbox"
+                                name="deadlineAlerts"
+                                checked
+                            >
+
+                            <span class="toggle-slider" id="deadline-alerts-slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Task Completion Updates -->
+                    <div class="setting-option" id="completion-updates-option">
+
+                        <div id="completion-updates-content">
+
+                            <h3 id="completion-updates-title">
+                                Task Completion Updates
+                            </h3>
+
+                            <p id="completion-updates-description">
+                                Receive updates when tasks are marked as completed.
+                            </p>
+
+                        </div>
+
+                        <label class="toggle-switch" for="completion-updates-checkbox" id="completion-updates-toggle">
+
+                            <input
+                                type="checkbox"
+                                id="completion-updates-checkbox"
+                                name="completionUpdates"
+                            >
+
+                            <span class="toggle-slider" id="completion-updates-slider"></span>
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Appearance -->
+                <section class="settings-card" id="appearance-settings-card">
+
+
+                    <div class="settings-card-heading" id="appearance-card-heading">
+
+                        <div class="settings-heading-icon pink-setting-icon" id="appearance-heading-icon">
+                            ◐
+                        </div>
+
+                        <div id="appearance-heading-content">
+
+                            <h2 id="appearance-card-title">
+                                Appearance
+                            </h2>
+
+                            <p id="appearance-card-description">
+                                Choose how Taskly looks on your device.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="appearance-options" id="appearance-options">
+
+
+                        <!-- Light Mode -->
+                        <label class="appearance-choice selected" for="light-theme" id="light-appearance-choice">
+
+                            <input
+                                type="radio"
+                                id="light-theme"
+                                name="theme"
+                                value="light"
+                                checked
+                            >
+
+
+                            <div class="theme-preview light-preview" id="light-theme-preview">
+
+                                <div class="theme-preview-sidebar" id="light-theme-sidebar"></div>
+
+                                <div class="theme-preview-content" id="light-theme-content">
+
+                                    <span id="light-theme-line-1"></span>
+                                    <span id="light-theme-line-2"></span>
+                                    <span id="light-theme-line-3"></span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="appearance-label" id="light-appearance-label">
+
+                                <strong id="light-theme-title">
+                                    Light Mode
+                                </strong>
+
+                                <span id="light-theme-description">
+                                    Clean and bright
+                                </span>
+
+                            </div>
+
+                        </label>
+
+
+                        <!-- Dark Mode -->
+                        <label class="appearance-choice" for="dark-theme" id="dark-appearance-choice">
+
+                            <input
+                                type="radio"
+                                id="dark-theme"
+                                name="theme"
+                                value="dark"
+                            >
+
+
+                            <div class="theme-preview dark-preview" id="dark-theme-preview">
+
+                                <div class="theme-preview-sidebar" id="dark-theme-sidebar"></div>
+
+                                <div class="theme-preview-content" id="dark-theme-content">
+
+                                    <span id="dark-theme-line-1"></span>
+                                    <span id="dark-theme-line-2"></span>
+                                    <span id="dark-theme-line-3"></span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="appearance-label" id="dark-appearance-label">
+
+                                <strong id="dark-theme-title">
+                                    Dark Mode
+                                </strong>
+
+                                <span id="dark-theme-description">
+                                    Easy on the eyes
+                                </span>
+
+                            </div>
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Security -->
+                <section class="settings-card" id="security-settings-card">
+
+
+                    <div class="settings-card-heading" id="security-card-heading">
+
+                        <div class="settings-heading-icon purple-setting-icon security-icon" id="security-heading-icon">
+
+                            <svg
+                                id="security-shield-icon"
+                                viewBox="0 0 24 24"
+                                width="23"
+                                height="23"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+
+                                <path id="security-shield-outline" d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+
+                                <path id="security-shield-check" d="m9 12 2 2 4-4"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div id="security-heading-content">
+
+                            <h2 id="security-card-title">
+                                Security
+                            </h2>
+
+                            <p id="security-card-description">
+                                Keep your account secure and protected.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Current Password -->
+                    <div class="settings-field security-field" id="current-password-field">
+
+                        <label for="current-password" id="current-password-label">
+                            Current Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="current-password"
+                            name="currentPassword"
+                            placeholder="Enter current password"
+                            autocomplete="current-password"
+                        >
+
+                    </div>
+
+
+                    <!-- New Password -->
+                    <div class="settings-field security-field" id="new-password-field">
+
+                        <label for="new-password" id="new-password-label">
+                            New Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="new-password"
+                            name="newPassword"
+                            placeholder="Enter new password"
+                            minlength="8"
+                            autocomplete="new-password"
+                        >
+
+                    </div>
+
+
+                    <!-- Confirm New Password -->
+                    <div class="settings-field security-field" id="confirm-password-field">
+
+                        <label for="confirm-password" id="confirm-password-label">
+                            Confirm New Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirmPassword"
+                            placeholder="Confirm new password"
+                            minlength="8"
+                            autocomplete="new-password"
+                        >
+
+                    </div>
+
+
+                    <div class="settings-card-footer" id="security-card-footer">
+
+                        <button type="button" class="save-button" id="update-password-button">
+                            Update Password
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Account Actions -->
+                <section class="settings-card danger-card" id="account-actions-card">
+
+
+                    <div class="settings-card-heading" id="account-actions-heading">
+
+                        <div class="settings-heading-icon red-setting-icon" id="account-actions-icon">
+                            !
+                        </div>
+
+                        <div id="account-actions-heading-content">
+
+                            <h2 id="account-actions-title">
+                                Account Actions
+                            </h2>
+
+                            <p id="account-actions-description">
+                                Manage your account access.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="danger-option" id="logout-option">
+
+                        <div id="logout-option-content">
+
+                            <h3 id="logout-option-title">
+                                Log Out
+                            </h3>
+
+                            <p id="logout-option-description">
+                                Sign out of your Taskly account.
+                            </p>
+
+                        </div>
+
+
+                        <a href="index.html" class="logout-button" id="settings-logout-button">
+                            Log Out
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+
+            <!-- Footer -->
+            <footer class="settings-footer" id="settings-footer">
+
+                <p id="settings-footer-copyright">
+                    © 2026 Taskly. Made for students, by students.
+                </p>
+
+                <p id="settings-footer-tagline">
+                    Stay organized. Stay productive.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+     <script src="api.js"></script>
+<script src="theme.js"></script>
+<script src="settings.js"></script>
+
+</body>
+</html>

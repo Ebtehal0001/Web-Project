@@ -1,0 +1,694 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskly | Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .stat-card-link {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .stat-card-link:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+
+<body id="dashboard-page">
+
+    <div class="dashboard-container" id="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="dashboard-sidebar">
+
+            <!-- Logo -->
+            <div class="logo" id="dashboard-logo">
+
+                <div class="logo-icon" id="dashboard-logo-icon">T</div>
+
+                <h2 id="dashboard-logo-title">
+                    taskly<span id="dashboard-logo-dot">.</span>
+                </h2>
+
+            </div>
+
+
+            <!-- Main Navigation -->
+            <div class="sidebar-section" id="dashboard-menu-section">
+
+                <p class="sidebar-label" id="dashboard-menu-label">MENU</p>
+
+                <nav class="sidebar-nav" id="dashboard-main-navigation">
+
+                    <a href="dashboard.html" class="nav-link active" id="dashboard-nav-link">
+
+                        <span class="nav-icon" id="dashboard-nav-icon">▦</span>
+
+                        Dashboard
+
+                    </a>
+
+
+                    <a href="tasks.html" class="nav-link" id="tasks-nav-link">
+
+                        <span class="nav-icon" id="tasks-nav-icon">☷</span>
+
+                        My Tasks
+
+                    </a>
+
+
+                    <a href="calendar.html" class="nav-link" id="calendar-nav-link">
+
+                        <span class="nav-icon" id="calendar-nav-icon">▣</span>
+
+                        Calendar
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+            <!-- Sidebar Bottom -->
+            <div class="sidebar-bottom" id="dashboard-sidebar-bottom">
+
+                <div class="sidebar-section" id="dashboard-preferences-section">
+
+                    <p class="sidebar-label" id="dashboard-preferences-label">
+                        PREFERENCES
+                    </p>
+
+                    <nav class="sidebar-nav" id="dashboard-preferences-navigation">
+
+                        <a href="settings.html" class="nav-link" id="settings-nav-link">
+
+                            <span class="nav-icon" id="settings-nav-icon">⚙</span>
+
+                            Settings
+
+                        </a>
+
+
+                        <a href="index.html" class="nav-link logout-link" id="dashboard-logout-link">
+
+                            <span class="nav-icon" id="dashboard-logout-icon">↪</span>
+
+                            Log Out
+
+                        </a>
+
+                    </nav>
+
+                </div>
+
+
+                <!-- User Profile -->
+                <div class="sidebar-profile" id="dashboard-sidebar-profile">
+
+                    <div class="profile-avatar" id="dashboard-profile-avatar">S</div>
+
+                    <div class="profile-info" id="dashboard-profile-info">
+
+                        <h4 id="dashboard-profile-name">Student Name</h4>
+
+                        <p id="dashboard-profile-role">University Student</p>
+
+                    </div>
+
+                    <span class="profile-menu" id="dashboard-profile-menu">•••</span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content" id="dashboard-main-content">
+
+
+            <!-- Header -->
+            <header class="top-header" id="dashboard-header">
+
+                <div id="dashboard-header-text">
+
+                    <p class="welcome-label" id="dashboard-welcome-label">
+                        WELCOME BACK!
+                    </p>
+
+                    <h1 id="dashboard-welcome-heading">
+                        Good morning, Student!
+                    </h1>
+
+                    <p class="header-subtitle" id="dashboard-header-subtitle">
+                        Here's what's happening with your tasks today.
+                    </p>
+
+                </div>
+
+
+                <div class="header-actions" id="dashboard-header-actions">
+
+                    <button
+                        class="icon-button"
+                        id="dashboard-notifications-button"
+                        type="button"
+                        aria-label="Notifications"
+                    >
+
+                        🔔
+
+                        <span class="notification-dot" id="dashboard-notification-dot"></span>
+
+                    </button>
+
+
+                    <div class="header-date" id="dashboard-header-date">
+
+                        <span id="dashboard-header-date-icon">▦</span>
+
+                        December 2026
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- Statistics -->
+            <section class="stats-grid" id="dashboard-stats-grid">
+
+
+                <!-- Total Tasks -->
+                <a
+                    href="tasks.html?filter=all"
+                    class="stat-card stat-card-link"
+                    id="total-tasks-card"
+                >
+
+                    <div class="stat-top" id="total-tasks-stat-top">
+
+                        <span class="stat-icon purple-icon" id="total-tasks-icon">☷</span>
+
+                        <span class="stat-trend" id="total-tasks-label">
+                            Total Tasks
+                        </span>
+
+                    </div>
+
+                    <h2 id="total-tasks-count">24</h2>
+
+                    <p id="total-tasks-description">
+                        All your assigned tasks
+                    </p>
+
+                </a>
+
+
+                <!-- In Progress -->
+                <a
+                    href="tasks.html?filter=in-progress"
+                    class="stat-card stat-card-link"
+                    id="in-progress-card"
+                >
+
+                    <div class="stat-top" id="in-progress-stat-top">
+
+                        <span class="stat-icon orange-icon" id="in-progress-icon">◷</span>
+
+                        <span class="stat-trend" id="in-progress-label">
+                            In Progress
+                        </span>
+
+                    </div>
+
+                    <h2 id="in-progress-count">08</h2>
+
+                    <p id="in-progress-description">
+                        Tasks currently in progress
+                    </p>
+
+                </a>
+
+
+                <!-- Completed -->
+                <a
+                    href="tasks.html?filter=completed"
+                    class="stat-card stat-card-link"
+                    id="completed-card"
+                >
+
+                    <div class="stat-top" id="completed-stat-top">
+
+                        <span class="stat-icon green-icon" id="completed-icon">✓</span>
+
+                        <span class="stat-trend" id="completed-label">
+                            Completed
+                        </span>
+
+                    </div>
+
+                    <h2 id="completed-count">12</h2>
+
+                    <p id="completed-description">
+                        Tasks successfully completed
+                    </p>
+
+                </a>
+
+
+                <!-- Overdue -->
+                <a
+                    href="tasks.html?filter=overdue"
+                    class="stat-card stat-card-link"
+                    id="overdue-card"
+                >
+
+                    <div class="stat-top" id="overdue-stat-top">
+
+                        <span class="stat-icon red-icon" id="overdue-icon">!</span>
+
+                        <span class="stat-trend" id="overdue-label">
+                            Overdue
+                        </span>
+
+                    </div>
+
+                    <h2 id="overdue-count">04</h2>
+
+                    <p id="overdue-description">
+                        Tasks past their due date
+                    </p>
+
+                </a>
+
+            </section>
+
+
+            <!-- Dashboard Content -->
+            <section class="dashboard-grid" id="dashboard-grid">
+
+
+                <!-- Left Column -->
+                <div class="left-column" id="dashboard-left-column">
+
+
+                    <!-- My Tasks -->
+                    <div class="content-card tasks-card" id="dashboard-tasks-card">
+
+                        <div class="section-header" id="dashboard-tasks-header">
+
+                            <div id="dashboard-tasks-heading">
+
+                                <h2 id="dashboard-tasks-title">My Tasks</h2>
+
+                                <p id="dashboard-tasks-subtitle">
+                                    Keep track of your daily activities.
+                                </p>
+
+                            </div>
+
+
+                            <a href="tasks.html" class="view-all" id="dashboard-view-all">
+                                View All →
+                            </a>
+
+                        </div>
+
+
+                        <!-- Sample Task 1 -->
+                        <div class="task-item" id="dashboard-sample-task-1">
+
+                            <div class="task-checkbox" id="dashboard-task-1-checkbox"></div>
+
+                            <div class="task-details" id="dashboard-task-1-details">
+
+                                <h3 id="dashboard-task-1-title">
+                                    Complete Web Development Project
+                                </h3>
+
+                                <p id="dashboard-task-1-category">
+                                    Web Application Development
+                                </p>
+
+                            </div>
+
+                            <div class="task-meta" id="dashboard-task-1-meta">
+
+                                <span class="priority high" id="dashboard-task-1-priority">
+                                    High
+                                </span>
+
+                                <span class="task-date" id="dashboard-task-1-date">
+                                    Dec 15, 2026
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Sample Task 2 -->
+                        <div class="task-item" id="dashboard-sample-task-2">
+
+                            <div class="task-checkbox" id="dashboard-task-2-checkbox"></div>
+
+                            <div class="task-details" id="dashboard-task-2-details">
+
+                                <h3 id="dashboard-task-2-title">
+                                    Study Chapter 4
+                                </h3>
+
+                                <p id="dashboard-task-2-category">
+                                    Artificial Intelligence
+                                </p>
+
+                            </div>
+
+                            <div class="task-meta" id="dashboard-task-2-meta">
+
+                                <span class="priority medium" id="dashboard-task-2-priority">
+                                    Medium
+                                </span>
+
+                                <span class="task-date" id="dashboard-task-2-date">
+                                    Dec 16, 2026
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Sample Task 3 -->
+                        <div class="task-item" id="dashboard-sample-task-3">
+
+                            <div class="task-checkbox completed-check" id="dashboard-task-3-checkbox">
+                                ✓
+                            </div>
+
+                            <div class="task-details completed-task" id="dashboard-task-3-details">
+
+                                <h3 id="dashboard-task-3-title">
+                                    Submit Database Assignment
+                                </h3>
+
+                                <p id="dashboard-task-3-category">
+                                    Database Systems
+                                </p>
+
+                            </div>
+
+                            <div class="task-meta" id="dashboard-task-3-meta">
+
+                                <span class="priority low" id="dashboard-task-3-priority">
+                                    Low
+                                </span>
+
+                                <span class="task-date" id="dashboard-task-3-date">
+                                    Dec 12, 2026
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Sample Task 4 -->
+                        <div class="task-item" id="dashboard-sample-task-4">
+
+                            <div class="task-checkbox" id="dashboard-task-4-checkbox"></div>
+
+                            <div class="task-details" id="dashboard-task-4-details">
+
+                                <h3 id="dashboard-task-4-title">
+                                    Prepare Presentation Slides
+                                </h3>
+
+                                <p id="dashboard-task-4-category">
+                                    Software Engineering
+                                </p>
+
+                            </div>
+
+                            <div class="task-meta" id="dashboard-task-4-meta">
+
+                                <span class="priority high" id="dashboard-task-4-priority">
+                                    High
+                                </span>
+
+                                <span class="task-date" id="dashboard-task-4-date">
+                                    Dec 17, 2026
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Taskly Chatbot -->
+                    <div class="content-card chatbot-card" id="dashboard-chatbot-card">
+
+
+                        <!-- Chatbot Header -->
+                        <div class="chatbot-header" id="chatbot-header">
+
+                            <div class="chatbot-avatar" id="chatbot-avatar">
+                                🤖
+                            </div>
+
+                            <div class="chatbot-title" id="chatbot-title">
+
+                                <h2 id="chatbot-heading">
+                                    Taskly Assistant
+                                </h2>
+
+                                <p id="chatbot-subtitle">
+                                    Your personal study assistant
+                                </p>
+
+                            </div>
+
+                            <span class="chatbot-status" id="chatbot-status">
+                                Online
+                            </span>
+
+                        </div>
+
+
+                        <!-- Chat Messages -->
+                        <div class="chatbot-messages" id="chatMessages">
+
+                            <div class="bot-message" id="chatbot-welcome-message">
+
+                                Hi! I'm your Taskly Assistant!
+
+                                Ask me about your tasks, deadlines, or progress!
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Chat Input -->
+                        <form class="chatbot-input-area" id="chatForm">
+
+                            <input
+                                type="text"
+                                id="chatInput"
+                                name="message"
+                                placeholder="Ask me anything about your tasks..."
+                                autocomplete="off"
+                                aria-label="Message to Taskly Assistant"
+                                required
+                            >
+
+                            <button
+                                type="submit"
+                                id="chat-send-button"
+                                aria-label="Send message"
+                            >
+                                ➤
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Right Column -->
+                <div class="right-column" id="dashboard-right-column">
+
+
+                    <!-- Smart Priority -->
+                    <div class="content-card priority-card" id="dashboard-priority-card">
+
+                        <div class="section-header" id="dashboard-priority-header">
+
+                            <div id="dashboard-priority-heading">
+
+                                <h2 id="dashboard-priority-title">
+                                    Smart Priority
+                                </h2>
+
+                                <p id="dashboard-priority-subtitle">
+                                    Stay ahead of your deadlines.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Priority Message -->
+                        <div class="priority-message" id="dashboard-priority-message">
+
+                            <span class="priority-indicator" id="dashboard-priority-indicator"></span>
+
+                            <div id="dashboard-priority-message-content">
+
+                                <h3 id="dashboard-priority-message-title">
+                                    Needs your attention!
+                                </h3>
+
+                                <p id="dashboard-priority-message-description">
+                                    You have 2 tasks with approaching deadlines.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Priority Summary -->
+                        <div class="priority-summary" id="dashboard-priority-summary">
+
+                            <div id="dashboard-upcoming-summary">
+
+                                <span id="dashboard-upcoming-label">
+                                    Upcoming deadlines
+                                </span>
+
+                                <strong id="dashboard-upcoming-count">
+                                    02 Tasks
+                                </strong>
+
+                            </div>
+
+
+                            <div id="dashboard-overdue-summary">
+
+                                <span id="dashboard-overdue-label">
+                                    Overdue tasks
+                                </span>
+
+                                <strong class="danger-text" id="dashboard-overdue-count">
+                                    04 Tasks
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Progress -->
+                    <div class="content-card progress-card" id="dashboard-progress-card">
+
+                        <div class="section-header" id="dashboard-progress-header">
+
+                            <div id="dashboard-progress-heading">
+
+                                <h2 id="dashboard-progress-title">
+                                    My Progress
+                                </h2>
+
+                                <p id="dashboard-progress-subtitle">
+                                    Your overall task completion.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Progress Circle -->
+                        <div class="progress-circle" id="dashboard-progress-circle">
+
+                            <div class="progress-inner" id="dashboard-progress-inner">
+
+                                <strong id="dashboard-progress-percentage">
+                                    50%
+                                </strong>
+
+                                <span id="dashboard-progress-label">
+                                    Completed
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <p class="progress-description" id="dashboard-progress-description">
+                            Great work! Keep going and achieve your goals.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="footer" id="dashboard-footer">
+
+                <p id="dashboard-footer-copyright">
+                    © 2026 Taskly. Made for students, by students.
+                </p>
+
+                <p id="dashboard-footer-tagline">
+                    Stay organized. Stay productive.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript Files -->
+   <script src="api.js"></script>
+<script src="theme.js"></script>
+<script src="dashboard.js"></script>
+<script src="chatbot.js"></script>
+
+</body>
+</html>

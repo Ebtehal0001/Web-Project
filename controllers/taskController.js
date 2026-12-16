@@ -2,7 +2,6 @@ const Task = require('../models/Task');
 
 const getUserId = (req) => req.userId || (req.session && req.session.userId);
 
-// GET all tasks for logged-in user (sorted by Smart Priority) + Dashboard stats
 exports.getTasks = async (req, res) => {
   try {
     const userId = getUserId(req);
@@ -18,21 +17,17 @@ exports.getTasks = async (req, res) => {
     }
 
     const rawTasks = await Task.find(filter).sort({ dueDate: 1 });
-
-    // Attach Smart Priority metadata
     const tasks = rawTasks.map((task) => ({
       ...task.toObject(),
       ...task.getSmartMeta(),
     }));
 
-    // Sort: incomplete overdue/soonest first, completed last
     tasks.sort((a, b) => {
       if (a.status === 'Completed' && b.status !== 'Completed') return 1;
       if (a.status !== 'Completed' && b.status === 'Completed') return -1;
       return new Date(a.dueDate) - new Date(b.dueDate);
     });
 
-    // Calculate stats from ALL user tasks
     const allUserTasks = await Task.find({ user: userId });
     const stats = {
       total: allUserTasks.length,
@@ -62,11 +57,10 @@ exports.getTasks = async (req, res) => {
   }
 };
 
-// POST create a new task
 exports.createTask = async (req, res) => {
   try {
     const userId = getUserId(req);
-    const { title, category, description, dueDate, priority, status } = req.body;
+    const { title, category, description, dueDate, priority, status, notes, checklist } = req.body;
 
     if (!title || !dueDate) {
       return res.status(400).json({ message: 'Title and due date are required' });
@@ -80,6 +74,9 @@ exports.createTask = async (req, res) => {
       dueDate: new Date(dueDate),
       priority: priority || 'Medium',
       status: status || 'Pending',
+      notes: notes || '',
+      checklist: Array.isArray(checklist) ? checklist : [],
+      completedAt: status === 'Completed' ? new Date() : null,
     });
 
     res.status(201).json({
@@ -91,12 +88,11 @@ exports.createTask = async (req, res) => {
   }
 };
 
-// PUT/POST update an existing task
 exports.updateTask = async (req, res) => {
   try {
     const userId = getUserId(req);
     const { id } = req.params;
-    const { title, category, description, dueDate, priority, status } = req.body;
+    const { title, category, description, dueDate, priority, status, notes, checklist } = req.body;
 
     const task = await Task.findOne({ _id: id, user: userId });
     if (!task) {
@@ -108,7 +104,17 @@ exports.updateTask = async (req, res) => {
     if (description !== undefined) task.description = description;
     if (dueDate !== undefined) task.dueDate = new Date(dueDate);
     if (priority !== undefined) task.priority = priority;
-    if (status !== undefined) task.status = status;
+    if (notes !== undefined) task.notes = notes;
+    if (Array.isArray(checklist)) task.checklist = checklist;
+
+    if (status !== undefined) {
+      task.status = status;
+      if (status === 'Completed' && !task.completedAt) {
+        task.completedAt = new Date();
+      } else if (status !== 'Completed') {
+        task.completedAt = null;
+      }
+    }
 
     await task.save();
 
@@ -121,7 +127,6 @@ exports.updateTask = async (req, res) => {
   }
 };
 
-// DELETE remove a task
 exports.deleteTask = async (req, res) => {
   try {
     const userId = getUserId(req);

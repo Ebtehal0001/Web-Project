@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskly | Create Account</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page" id="register-page">
+
+    <main class="auth-container" id="register-container">
+
+        <!-- Left Welcome Section -->
+        <section class="auth-welcome" id="register-welcome-section">
+
+            <a href="index.html" class="auth-logo" id="registerLogo">
+
+                <div class="logo-icon" id="register-logo-icon">T</div>
+
+                <h2 id="register-logo-title">
+                    taskly<span id="register-logo-dot">.</span>
+                </h2>
+
+            </a>
+
+
+            <div class="welcome-content" id="register-welcome-content">
+
+                <div class="welcome-decoration" id="registerDecoration">
+                    <span class="decoration-circle" id="registerDecorationCircle"></span>
+                </div>
+
+
+                <p class="welcome-tag" id="registerWelcomeTag">
+                    START YOUR PRODUCTIVE JOURNEY
+                </p>
+
+
+                <h1 id="registerWelcomeTitle">
+                    Make every<br>
+                    day count.
+                </h1>
+
+
+                <p class="welcome-description" id="registerWelcomeDescription">
+                    Take control of your university life.
+                    Keep your assignments organized and
+                    stay on top of every deadline.
+                </p>
+
+
+                <div class="welcome-features" id="registerWelcomeFeatures">
+
+                    <div class="welcome-feature" id="register-feature-assignments">
+                        <span id="register-feature-assignments-icon">✓</span>
+                        Organize your assignments
+                    </div>
+
+
+                    <div class="welcome-feature" id="register-feature-deadlines">
+                        <span id="register-feature-deadlines-icon">✓</span>
+                        Manage your deadlines
+                    </div>
+
+
+                    <div class="welcome-feature" id="register-feature-goals">
+                        <span id="register-feature-goals-icon">✓</span>
+                        Achieve your study goals
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="welcome-footer" id="registerWelcomeFooter">
+                Made for students, by students.
+            </p>
+
+        </section>
+
+
+        <!-- Right Register Section -->
+        <section class="auth-form-section" id="register-form-section">
+
+            <div class="auth-form-wrapper" id="register-form-wrapper">
+
+
+                <!-- Mobile Logo -->
+                <div class="auth-mobile-logo" id="registerMobileLogo">
+
+                    <div class="logo-icon" id="register-mobile-logo-icon">T</div>
+
+                    <h2 id="register-mobile-logo-title">
+                        taskly<span id="register-mobile-logo-dot">.</span>
+                    </h2>
+
+                </div>
+
+
+                <!-- Register Heading -->
+                <div class="auth-heading" id="register-heading-section">
+
+                    <p class="auth-small-title" id="registerSmallTitle">
+                        GET STARTED
+                    </p>
+
+                    <h2 id="registerHeading">
+                        Create your account
+                    </h2>
+
+                    <p id="registerDescription">
+                        Join Taskly and start organizing your university life.
+                    </p>
+
+                </div>
+
+
+                <!-- Register Form -->
+                <form class="auth-form" id="registerForm">
+
+
+                    <!-- Full Name -->
+                    <div class="form-group" id="register-name-group">
+
+                        <label for="fullName" id="register-name-label">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group" id="register-email-group">
+
+                        <label for="email" id="register-email-label">
+                            University Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="student@university.edu"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group" id="register-password-group">
+
+                        <label for="password" id="register-password-label">
+                            Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div class="form-group" id="register-confirm-password-group">
+
+                        <label for="confirmPassword" id="register-confirm-password-label">
+                            Confirm Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Terms and Conditions -->
+                    <label
+                        class="remember-label register-terms"
+                        for="termsCheckbox"
+                        id="register-terms-label"
+                    >
+
+                        <input
+                            type="checkbox"
+                            id="termsCheckbox"
+                            name="terms"
+                            required
+                        >
+
+                        <span id="register-terms-text">
+
+                            I agree to the
+
+                            <a href="#" id="registerTermsLink">
+                                Terms of Service
+                            </a>
+
+                            and
+
+                            <a href="#" id="registerPrivacyLink">
+                                Privacy Policy
+                            </a>.
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- Form Feedback -->
+                    <p
+                        id="registerMessage"
+                        class="auth-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+
+                    <!-- Create Account Button -->
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                        id="registerButton"
+                    >
+
+                        Create Account
+
+                        <span id="register-button-arrow">→</span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- Login Link -->
+                <div class="auth-switch" id="registerLoginSwitch">
+
+                    Already have an account?
+
+                    <a href="login.html" id="goToLogin">
+                        Sign in
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+       <script src="api.js"></script>
+    <script src="theme.js"></script>
+    <script src="register.js"></script>
+
+</body>
+</html>
